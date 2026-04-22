@@ -1,16 +1,35 @@
-## Hi there 👋
+## Hi there 👋, I'm Adedeji
 
-<!--
-**Samuel-Adedeji06/Samuel-Adedeji06** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 💻 Software Developer • Full-Stack Web Developer
 
-Here are some ideas to get you started:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+
+## 👨‍💻 About Me
+
+- 🔭 I’m a Full-stack developer focused on building responsive and user user-friendly website using modern web technologies.
+
+---
+
+## 🛠️ Tech Stack
+
+**Languages:**
+- HTML5, CSS3, JavaScript, Python
+
+**Frameworks & Tools:**
+- Firebase, Git, Bootstrap, React, Next.js
+
+**Database**
+- MongoDB
+
+---
+## 🌟 Featured Projects
+
+- 🔹 [Mini-E-Commerce](https://github.com/yourusername/contentful)
+- 🔹 [Calculator](https://github.com/yourusername/calculator)
+- 🔹 [AI Project](https://github.com/yourusername/ai-project)
+
+---
+# 🤝 Let’s Connect
+
+**Let's Build Something Amazing**
+Whether you need a full-stack web application, backend development, or just want to discuss an idea, I’d love to hear from you.
