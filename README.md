@@ -1,6 +1,7 @@
 ## Hi there 👋, I'm Adedeji
 
-## 💻 Software Developer • Full-Stack Web Developer
+
+  ## 💻 Software Developer • Full-Stack Web Developer
 
 
 
